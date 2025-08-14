@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Cast Your Vote</h1>
+<form method="POST">
+    {{ form.hidden_tag() }}
+    <p>{{ form.voter_name.label }}<br>{{ form.voter_name(size=30) }}</p>
+    <p>{{ form.candidate_id.label }}<br>{{ form.candidate_id() }}</p>
+    <p>{{ form.submit() }}</p>
+</form>
+{% endblock %}

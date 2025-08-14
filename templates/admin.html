@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Admin - Vote Count</h1>
+<table border="1" cellpadding="8">
+<tr>
+    <th>Candidate</th>
+    <th>Party</th>
+    <th>Votes</th>
+</tr>
+{% for c in candidates %}
+<tr>
+    <td>{{ c.name }}</td>
+    <td>{{ c.party }}</td>
+    <td>{{ vote_counts[c.id] }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
